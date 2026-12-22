@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="canvas_black">#090909</color>
+    <color name="panel_dark">#111111</color>
+    <color name="rule_hairline">#222222</color>
+    <color name="text_primary">#EAEAEA</color>
+    <color name="text_secondary">#7A7A7A</color>
+    <color name="indicator_armed">#D71921</color>
+    <color name="indicator_disarmed">#333333</color>
+</resources>

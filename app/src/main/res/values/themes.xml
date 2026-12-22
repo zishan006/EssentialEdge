@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.EssentialEdge" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="android:windowBackground">@color/canvas_black</item>
+        <item name="android:statusBarColor">@color/canvas_black</item>
+        <item name="android:navigationBarColor">@color/canvas_black</item>
+        <item name="colorSurface">@color/panel_dark</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+        <item name="colorPrimary">@color/text_primary</item>
+        <item name="colorOnPrimary">@color/canvas_black</item>
+        <item name="bottomSheetDialogTheme">@style/ThemeOverlay.EssentialEdge.BottomSheet</item>
+    </style>
+
+    <style name="ThemeOverlay.EssentialEdge.BottomSheet" parent="ThemeOverlay.Material3.BottomSheetDialog">
+        <item name="bottomSheetStyle">@style/Widget.EssentialEdge.BottomSheet</item>
+    </style>
+
+    <style name="Widget.EssentialEdge.BottomSheet" parent="Widget.Material3.BottomSheet">
+        <item name="backgroundTint">@color/panel_dark</item>
+        <item name="shapeAppearanceOverlay">@style/ShapeAppearance.EssentialEdge.Square</item>
+        <item name="android:elevation">0dp</item>
+    </style>
+
+    <style name="ShapeAppearance.EssentialEdge.Square" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">0dp</item>
+    </style>
+</resources>
