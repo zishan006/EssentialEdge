@@ -1,5 +1,7 @@
 # EssentialEdge
 
+[![Download Latest APK](https://img.shields.io/github/v/release/zishan006/EssentialEdge?label=Download%20APK&style=for-the-badge&color=D71921)](https://github.com/zishan006/EssentialEdge/releases/latest/download/EssentialEdge.apk)
+[![Releases](https://img.shields.io/badge/Releases-Changelog-111111?style=for-the-badge)](https://github.com/zishan006/EssentialEdge/releases/latest)
 **Turn the Nothing Phone (3a) Lite's Essential Key into an actual hardware utility — no root, no bloat, no accidental screenshots.**
 
 If you own a Nothing Phone (3a) Lite, you know the pain: there's a crisp physical button sitting right beneath the power key, and every time you reach for it, it fires off Essential Space or snaps a screenshot you didn't ask for.
@@ -110,7 +112,7 @@ Once your phone boots back up, press the physical **Essential Key**. Nothing sho
 ### Step 4: Install EssentialEdge
 
 #### Option A: Install the APK (Fastest)
-1. Download the latest `EssentialEdge.apk` from the **Releases** section (or build one from Android Studio).
+1. Download the latest **[EssentialEdge.apk](https://github.com/zishan006/EssentialEdge/releases/latest/download/EssentialEdge.apk)** (or view all versions on the **[Releases page](https://github.com/zishan006/EssentialEdge/releases/latest)**).
 2. Either tap the `.apk` on your phone to install it, **or** install it straight over USB while your phone is still plugged in:
 
 ```bash
