@@ -222,3 +222,17 @@ app/src/main/java/com/zishan/essentialedge/
 ---
 
 Developed by **[Zishan](https://github.com/zishan006)**
+
+## Installation Note
+
+> **Note (Google Play Protect):** Because EssentialEdge uses an AccessibilityService to intercept the hardware key, Play Protect may block direct APK installs from a browser in some regions (including India). To install it cleanly:
+> - **Recommended (via ADB):** Run `adb install EssentialEdge.apk` from your PC.
+> - **On-device:** Open **Play Store → Profile → Play Protect → Settings (⚙)**, temporarily toggle **Scan apps with Play Protect** off, install the APK, and toggle it back on.
+
+---
+
+## Feedback & Support
+
+If you run into any issues while installing or setting up EssentialEdge, please feel free to email me at **[zishanbijapur06@gmail.com](mailto:zishanbijapur06@gmail.com)** or open an issue on **[GitHub Issues](https://github.com/zishan006/EssentialEdge/issues)**.
+
+I'd also love to hear your feedback and feature ideas to help improve the app in future updates!
